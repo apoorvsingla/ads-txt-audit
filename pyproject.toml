@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adstxt-audit"
+version = "1.0.0"
+description = "Fetch, store, and audit publisher ads.txt files with SQLite."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ads.txt Audit contributors" }]
+keywords = ["ads.txt", "adtech", "sqlite", "data-quality"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[project.scripts]
+adstxt-audit = "adstxt_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["adstxt_audit*"]
